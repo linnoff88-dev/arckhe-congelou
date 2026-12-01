@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Congelou](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Congelou](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-congelou/
 
 A **38s short with a time-freeze effect**, made 100% with the author's **Kling AI subscription** through the official `kling` CLI:
 I put a chicken in the oven to roast, have a coffee, open the oven, the chicken comes out **alive**, I get scared and **everything freezes**.
@@ -10,7 +10,7 @@ When time resumes, chaos follows.
 
 ## ðŸ“– User guide
 
-Full guide (landing + step by step + how to repeat with another story): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step + how to repeat with another story): **https://linnoff88-dev.github.io/arckhe-congelou/
 
 ðŸŽ¬ Videos: [v1 original](guia/assets/congelou.mp4) Â· [v2 total freeze + stops](guia/assets/congelou_v2.mp4) Â· [v3 cat in the microwave (4K, 2 freezes)](guia/assets/microondas.mp4)
 

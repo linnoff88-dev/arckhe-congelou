@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Congelou](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![Congelou](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-congelou/
 
 Corto de **38s con efecto time freeze**, hecho 100% con la **suscripciêÂ³n Kling AI** del autor mediante el CLI oficial `kling`:
 pongo un pollo a asar, tomo un cafêÂ©, abro el horno, el pollo sale **vivo**, me asusto y **todo se congela**.
@@ -10,7 +10,7 @@ Cuando el tiempo vuelve, llega el desastre.
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso + cêÂ³mo repetir con otra historia): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso + cêÂ³mo repetir con otra historia): **https://linnoff88-dev.github.io/arckhe-congelou/
 
 ê°Å¸Å½Â¬ Videos: [v1 original](guia/assets/congelou.mp4) êÂ· [v2 congelamiento total + paradas](guia/assets/congelou_v2.mp4) êÂ· [v3 gato en el microondas (4K, 2 congelamientos)](guia/assets/microondas.mp4)
 

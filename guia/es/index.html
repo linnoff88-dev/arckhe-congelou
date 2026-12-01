@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Congelou ê¢â¬â efecto time freeze con tu suscripciêÂ³n Kling AI</title>
 <meta name="description" content="Corto de ~38s con efecto time freeze hecho 100% con la suscripciêÂ³n Kling AI vêÂ­a CLI oficial: keyframe con rostro real, 4 clips Kling 3.0 con audio nativo encadenados por el êÂºltimo cuadro y montaje con ffmpeg. Prompts, scripts y cêÂ³mo repetirlo con otro tema.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-congelou/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-congelou/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-congelou/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -80,7 +81,7 @@
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
   pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px 1fr;gap:16px;margin-bottom:26px}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -125,7 +126,7 @@
     <a class="sec" href="#outro">Otro tema</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/congelou" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-congelou" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -141,7 +142,7 @@
         <a class="btn ghost" href="#guia">Empezar la guêÂ­a</a>
       </div>
     </div>
-    <figure><img src="../assets/banner.jpg" alt="Banner Congelou: hombre asustado y pollo asado congelado en el aire"></figure>
+    <figure><img src="../../capa/capa.png" alt="Banner Congelou: hombre asustado y pollo asado congelado en el aire"></figure>
   </div>
 </header>
 
@@ -264,7 +265,7 @@ FROZEN CAMERA: The camera slowly glides around the frozen scene [...]
 RESUME: Time resumes instantly at normal speed with no effect. The chicken crashes onto the kitchen counter [...]
 
 Sound: [...] during the freeze total silence with only a low high-pitched ringing tone [...]</pre></details>
-  <p class="mut" style="font-size:.9rem">Prompts completos: <a href="https://github.com/linnoff88-dev/congelou/tree/main/prompts" target="_blank" rel="noopener">github.com/linnoff88-dev/congelou/prompts</a>.</p>
+  <p class="mut" style="font-size:.9rem">Prompts completos: <a href="https://github.com/linnoff88-dev/arckhe-congelou/tree/main/prompts" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-congelou/prompts</a>.</p>
   <div class="grid g3" style="margin-top:20px">
     <div class="card"><h3>ê°Å¸Â§Å  La regla de oro del freeze</h3><p>Todo objeto suspendido necesita una causa. El romero vuela porque el pollo saltêÂ³ de la bandeja; el cafêÂ© vuela porque la taza se volcêÂ³ del susto.</p></div>
     <div class="card"><h3>ê°Å¸Å½Â¥ La cêÂ¡mara se mueve, el mundo no</h3><p>Pide "nothing moves except the camera" y describe el recorrido de la cêÂ¡mara entre los objetos suspendidos.</p></div>
@@ -297,7 +298,7 @@ Sound: [...] during the freeze total silence with only a low high-pitched ringin
   <div class="step"><div class="b">2</div><div>
     <h3>Crea una carpeta nueva y copia los scripts</h3>
 <pre><span class="k">mkdir</span> ~/projetos/meu-freeze &amp;&amp; <span class="k">cd</span> ~/projetos/meu-freeze
-<span class="k">cp</span> ~/projetos/congelou/{keyframe,clip,fetch,montar}.sh .
+<span class="k">cp</span> ~/projetos/arckhe-congelou/{keyframe,clip,fetch,montar}.sh .
 <span class="k">mkdir</span> prompts ref &amp;&amp; <span class="k">cp</span> <span class="s">minha-foto.jpg</span> ref/</pre>
   </div></div>
 
@@ -320,7 +321,7 @@ Sound: [...] during the freeze total silence with only a low high-pitched ringin
     <p>Se puede pedir en lenguaje natural. Di "usa mi suscripciêÂ³n klingai" para que use el CLI <code>kling</code>, y pasa la historia y el archivo de plantilla del freeze.</p>
 <pre><span class="c"># ejemplo de solicitud</span>
 <span class="s">"usa el klingai directo y crea esta historia: ... congelo como este prompt</span>
-<span class="s"> ~/projetos/congelou/prompts/freeze_effect_template_en.md; jêÂºntalo con sonido"</span></pre>
+<span class="s"> ~/projetos/arckhe-congelou/prompts/freeze_effect_template_en.md; jêÂºntalo con sonido"</span></pre>
   </div></div>
 </div></section>
 
@@ -338,7 +339,7 @@ Sound: [...] during the freeze total silence with only a low high-pitched ringin
   <div class="wrap">
     <div class="pill">Kling AI 3.0</div><div class="pill">kling CLI</div><div class="pill">ffmpeg</div><div class="pill">bash</div>
     <p style="margin-top:18px">Congelou êÂ· hecho con la suscripciêÂ³n Kling AI del autor êÂ·
-      <a href="https://github.com/linnoff88-dev/congelou">linnoff88-dev/congelou</a> êÂ·
+      <a href="https://github.com/linnoff88-dev/arckhe-congelou">linnoff88-dev/congelou</a> êÂ·
       <a href="https://ARCKHê AI">ARCKHê AI</a></p>
   </div>
 </footer>
