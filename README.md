@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Congelou](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-congelou/guia/)
+[![Congelou](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-congelou/guia/index.html)
 
 Curta de **38s com efeito time freeze**, feito 100% pela **assinatura Kling AI** via CLI oficial `kling`:
 coloco um frango para assar, tomo um café, abro o forno, o frango sai **vivo**, eu me assusto e **tudo congela**.
@@ -42,4 +42,4 @@ kling login
 Custo medido (plano Pro): 12 créditos/s no Kling 3.0 1080p com áudio. O filme todo saiu por ~476 créditos.
 
 ---
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-congelou)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-congelou/guia/index.html)
