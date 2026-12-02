@@ -19,7 +19,7 @@ A young dark-haired woman approaches from the opposite direction in a neutral ja
 
 ## [STYLE]
 
-Ultra-realistic cARCKHêtic live-action. Natural skin and fabric, accurate motion, shallow depth of field, daylight bloom, handheld 35mm look.
+Ultra-realistic cARCKHÉtic live-action. Natural skin and fabric, accurate motion, shallow depth of field, daylight bloom, handheld 35mm look.
 
 ## [CAMERA]
 
