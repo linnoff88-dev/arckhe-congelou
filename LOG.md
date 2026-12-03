@@ -10,7 +10,7 @@ Ref de rosto: `ref/nei.jpg` (cêÂ³pia de ~/projetos/explicavideos/guia/asset
 - 15:04 clip C OK (180 crêÂ©d, 15.04s, freeze funcionou: frango suspenso + êÂ³rbita) ê¢â â C_last.png; clip D submetido (10s, estrago)
 - 15:10 clip D OK (120 crêÂ©d, 10.04s; cozinha deriva um pouco pro genêÂ©rico) ê¢â â montagem
 - 15:12 FINAL congelou_final.mp4 38.0s 1920x1080, -14.8 LUFS. Total ~476 crêÂ©ditos Kling (7973.8 ê¢â â 7497.8). Capa refeita com quadro real do freeze (Codex gerou folha congelada, off-topic).
-- 15:15 publicado: repo linnoff88-dev/congelou (e6d507a), guia PT/EN/ES 200; portal 6a4feae, ARCKHÉbuscas f6d2bb4, ARCKHÉpro-mono 10af3aa
+- 15:15 publicado: repo linnoff88-dev/congelou (e6d507a), guia PT/EN/ES 200; portal 6a4feae, ARCKHÉbuscas f6d2bb4, ARCKHÉ AI-mono 10af3aa
 - 16:09 V2 pedida: galinha sai na hora, freeze total (inclusive ele, sêÂ³ cêÂ¢mera), volta em cêÂ¢mera muito lenta ê¢â â natural. Reusa A,B. C2 submetido (12s)
 - 16:10 V3 pedida: prato no microondas, sai gato vivo assustado, eu viro/derrubo tudo. Estilo v2 (freeze total + rampa slow-mo).
 - 16:11 k3 OK (20 crêÂ©d); M1 submetido (8s)
