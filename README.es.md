@@ -42,4 +42,4 @@ kling login
 Costo medido (plan Pro): 12 crêÂ©ditos/s en Kling 3.0 a 1080p con audio. La pelêÂ­cula completa costêÂ³ ~476 crêÂ©ditos.
 
 ---
-[ARCKHÉ AI](https://ARCKHÉ AI)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
