@@ -42,4 +42,4 @@ kling login
 Costo medido (plan Pro): 12 créditos/s en Kling 3.0 a 1080p con audio. La película completa costó ~476 créditos.
 
 ---
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-congelou/arckhe-ai/)

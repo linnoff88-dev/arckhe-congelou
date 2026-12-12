@@ -1,4 +1,4 @@
-# ê°Å¸Å½Â FREEZE EFFECT VIDEO PROMPT (template original)
+# 🎁 FREEZE EFFECT VIDEO PROMPT (template original)
 
 > Modelo de referência usado para escrever `prompts/C.txt` (o clipe do congelamento).
 > Mantenha o esqueleto ([SCENE] → [TIME FREEZE] → [FROZEN CAMERA] → [RESUME] → [CONTINUITY] → [RULES]) e troque o conteúdo pela sua cena.
